@@ -1,0 +1,7 @@
+demucs-mlx==1.6.1
+rmvpe-onnx==0.2.3
+librosa==0.11.0
+soundfile>=0.13,<1
+fastapi>=0.120,<1
+uvicorn>=0.38,<1
+python-multipart>=0.0.22,<1

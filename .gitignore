@@ -1,0 +1,20 @@
+# Local song library and model cache
+/data/
+/.cache/
+
+# Python environment and bytecode
+.venv/
+__pycache__/
+*.pyc
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+
+# macOS metadata
+.DS_Store
